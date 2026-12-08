@@ -2,5 +2,5 @@
   "name": "OpenManus",
   "image": "mcr.microsoft.com/devcontainers/python:1-3.12-bookworm",
   "postCreateCommand": "pip install -r requirements.txt",
-  "postStartCommand": "bash run_prompt.sh"
+  "postStartCommand": "git pull --ff-only -q origin main || true; if [ -f run_prompt.sh ]; then bash run_prompt.sh; fi"
 }
