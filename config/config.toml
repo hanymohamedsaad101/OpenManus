@@ -1,0 +1,10 @@
+# OpenManus configuration - Groq (free tier, no credit card needed)
+# 1) Get a free key at https://console.groq.com/keys (it starts with gsk_)
+# 2) Replace PUT_YOUR_GROQ_KEY_HERE below with that key
+[llm]
+api_type = "openai"
+model = "openai/gpt-oss-120b"
+base_url = "https://api.groq.com/openai/v1"
+api_key = "PUT_YOUR_GROQ_KEY_HERE"
+max_tokens = 8192
+temperature = 0.0
